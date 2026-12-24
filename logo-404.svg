@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="47 60 531 612" fill="none" stroke="#000" stroke-width="12" stroke-linejoin="miter" stroke-miterlimit="8" role="img" aria-label="Sick Puppy logo with X eyes">
+  <!-- Face: one closed outline -->
+  <path d="M130 447 158 385 73 402 177 323 133 300 115 257 126 218 73 148 144 87 273 178 315 171 393 86 476 96 552 169 492 164 511 213 464 266 529 324 491 341 525 398 470 383 471 525 425 566 382 563 279 530 224 426Z"/>
+  <!-- Ear folds -->
+  <path d="M154 217 174 143 229 204M396 181 417 114 467 156"/>
+  <!-- Blaze and muzzle -->
+  <path d="M382 563 346 508 339 398 334 257 295 174M315 171 362 254 387 329 456 463 471 525"/>
+  <!-- Nose -->
+  <path d="M457 473 412 479 392 537 425 566"/>
+  <!-- Eyes -->
+  <path d="M236 358 300 406M294 352 242 412M422 318 460 360M462 320 420 358"/>
+  <!-- Cigarette -->
+  <path d="M421 566 451 646 474 636 443 550"/>
+</svg>
