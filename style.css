@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111;
+  color: #f4f4f0;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.75rem, 12vw, 10rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+h1 span {
+  display: block;
+}
+
+p {
+  margin: 1.5rem 0 0;
+  font-size: 1.125rem;
+  color: #b5b5ae;
+}
+
+a {
+  color: inherit;
+}
