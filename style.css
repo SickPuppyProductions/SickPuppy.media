@@ -38,3 +38,10 @@ p {
 a {
   color: inherit;
 }
+
+img {
+  display: block;
+  width: clamp(10rem, 30vw, 20rem);
+  height: auto;
+  margin-bottom: 2rem;
+}
