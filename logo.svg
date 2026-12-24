@@ -1,18 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 14 610 700" role="img" aria-label="Sick Puppy logo">
-  <!-- Head. The white edge keeps it visible on dark backgrounds. -->
-  <path fill="#000" stroke="#fff" stroke-width="12" stroke-miterlimit="8" d="M190 40 312 160 352 160 440 84 530 110 604 214 540 214 520 296 600 368 546 382 562 436 470 440 440 690 214 690 186 440 112 436 130 386 56 368 140 296 98 108Z"/>
-  <g fill="#fff">
-    <!-- Ears -->
-    <path d="M184 104 252 178 176 214Z"/>
-    <path d="M452 136 502 152 474 214 416 178Z"/>
-    <!-- Blaze and muzzle -->
-    <path d="M320 200 350 200 390 330 440 510 400 590 330 590 300 510 336 330Z"/>
-    <!-- Eyes -->
-    <path d="M176 346 306 366 268 412Z"/>
-    <path d="M414 366 512 346 446 408Z"/>
-    <!-- Cigarette -->
-    <path d="M374 604 402 604 420 668 392 668Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 14 620 700" fill="none" stroke="#000" stroke-width="16" stroke-miterlimit="8" role="img" aria-label="Sick Puppy logo">
+  <!-- Head -->
+  <path d="M190 40 312 160 352 160 440 84 530 110 604 214 540 214 520 296 600 368 546 382 562 436 470 440 440 690 214 690 186 440 112 436 130 386 56 368 140 296 98 108Z"/>
+  <!-- Blaze and muzzle -->
+  <path d="M320 214 342 330 300 510 334 590 400 590 440 510 392 330 354 214"/>
+  <!-- Eyes -->
+  <path d="M182 350 296 384M430 384 516 350"/>
   <!-- Nose -->
-  <path d="M352 520 452 507 452 542 404 572Z"/>
+  <path d="M440 510 354 520 400 590"/>
+  <!-- Cigarette -->
+  <path d="M378 590 396 654"/>
 </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 14 620 700" fill="none" stroke-width="16" stroke-miterlimit="8" role="img" aria-label="Sick Puppy logo">
+  <style>svg { stroke: #000 } @media (prefers-color-scheme: dark) { svg { stroke: #fff } }</style>
+  <!-- Head -->
+  <path d="M190 40 312 160 352 160 440 84 530 110 604 214 540 214 520 296 600 368 546 382 562 436 470 440 440 690 214 690 186 440 112 436 130 386 56 368 140 296 98 108Z"/>
+  <!-- Blaze and muzzle -->
+  <path d="M320 214 342 330 300 510 334 590 400 590 440 510 392 330 354 214"/>
+  <!-- Eyes -->
+  <path d="M182 350 296 384M430 384 516 350"/>
+  <!-- Nose -->
+  <path d="M440 510 354 520 400 590"/>
+  <!-- Cigarette -->
+  <path d="M378 590 396 654"/>
+</svg>
