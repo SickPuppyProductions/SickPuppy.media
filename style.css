@@ -46,3 +46,28 @@ img {
   margin-bottom: 2rem;
   filter: invert(1);
 }
+
+.contact {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  margin-top: 2rem;
+  padding: 0 1.5rem;
+  background: #f4f4f0;
+  color: #000;
+  font-size: 1.125rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact:hover {
+  background: #000;
+  color: #f4f4f0;
+  box-shadow: inset 0 0 0 2px #f4f4f0;
+}
+
+.contact:focus-visible {
+  outline: 2px solid #f4f4f0;
+  outline-offset: 4px;
+}

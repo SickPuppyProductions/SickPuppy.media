@@ -1,1 +1,5 @@
 .DS_Store
+
+# Keep video files out of the public repo
+*.mp4
+*.mov
